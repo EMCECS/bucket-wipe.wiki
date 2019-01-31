@@ -4,7 +4,7 @@ Welcome to the bucket-wipe wiki!
 
 bucket-wipe is a tool designed to enumerate a bucket and delete all of its contents in parallel threads. 
 
-#Why use bucket-wipe?
+# Why use bucket-wipe?
 
 This tool allows to delete non-empty bucket. At the end the bucket can be optionally deleted as well.
 
