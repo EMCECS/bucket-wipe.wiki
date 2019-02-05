@@ -10,7 +10,7 @@ This tool allows a user to delete non-empty bucket. At the end the bucket can be
 
 # What it Does?
 
-This tool permanently deletes all data from the bucket and, by default, the bucket itself. However, a bucket can be kept after emptied with the `--keep-bucket` option. **Please note: Data cannot be recovered after deletion**.
+This tool permanently deletes all data from the bucket and, by default, the bucket itself. However, a bucket can be kept after emptied with the `--keep-bucket` option. **Please note: data cannot be recovered after deletion**.
 
 # Examples of Use
 
