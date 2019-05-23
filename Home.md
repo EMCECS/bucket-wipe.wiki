@@ -26,11 +26,11 @@ java -jar bucket-wipe-1.10.jar -e <end-point> -a <access-key> -s <secret-key> <b
 ```
 3. Delete all files and directories in an Atmos namespace, then delete the directory. In this example there is no external load balancer, so we keep do not deactivate the smart-client.(1)*
 ```
-java -jar bucket-wipe-1.10.jar -atmos -e <end-point> -a <atmos uid> -s <secret-key> <atmos-directory-path>
+java -jar bucket-wipe-1.10.jar --atmos -e <end-point> -a <atmos uid> -s <secret-key> -p <atmos-namespace-path>
 ```
 4. Delete all files and directories in an Atmos namespace, but keep the empty directory. In this example there is an external load balancer in place, therefore the -no-smart-client option is used.(1)*
 ```
-java -jar bucket-wipe-1.10.jar -atmos -e <end-point> -a <atmos uid> -s <secret-key> --no-smart-client --keep-bucket <atmos-directory-path>
+java -jar bucket-wipe-1.10.jar --atmos -e <end-point> -a <atmos uid> -s <secret-key> --no-smart-client --keep-bucket -p <atmos-namespace-path>
 ```
 ________________________________________________________________________
 `(1)* Applicable only when bucket-wipe version with Atmos support is used.`
